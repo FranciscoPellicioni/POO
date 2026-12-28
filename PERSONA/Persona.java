@@ -1,3 +1,4 @@
+package PERSONA;
 /*Ejercicio 1 - Tu primera clase
 #Objetivo
 

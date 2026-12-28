@@ -1,3 +1,4 @@
+package PERRO;
  public class Perro {
     private String nombre;
     private int edad;
@@ -15,4 +16,5 @@
         edad = edad + 1;
         System.out.println(nombre + " tiene " + edad + " años");
     }
-}
+ }
+
